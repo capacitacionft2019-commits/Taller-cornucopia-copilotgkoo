@@ -5,6 +5,7 @@ Namespace Lab_OIDC_PKCE_Web.Tests
     <TestClass>
     Public Class OIDC_VulnerableTests
         <TestMethod>
+        <TestCategory("Integracion")>
         Public Sub BuscarAutorInseguro_IdValido_ReturnaAutorSinError()
             ' Arrange
             Dim idComentario As String = "1"
