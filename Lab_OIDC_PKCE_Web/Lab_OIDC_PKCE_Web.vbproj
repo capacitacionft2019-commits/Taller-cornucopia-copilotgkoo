@@ -1,0 +1,13 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+
+	<PropertyGroup>
+		<RootNamespace>Lab_OIDC_PKCE_Web</RootNamespace>
+		<TargetFramework>net10.0-windows7.0</TargetFramework>
+		<RuntimeIdentifier>win-x64</RuntimeIdentifier>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<PackageReference Include="Microsoft.Data.SqlClient" Version="7.1.2" />
+	</ItemGroup>
+
+</Project>
